@@ -1,0 +1,2338 @@
+Included project files
+
+├── html/
+│   └── index.html
+├── css/
+│   ├── variable.css
+│   ├── style.css
+│   └── responsive.css
+└── script.js
+
+# ================================================== FILE: html/index.html
+```html
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BOSS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../css/variable.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <header>
+      <!--navbar-->
+      <nav class="navbar">
+        <div class="nav-logo">
+          <img src="../assets/boss logo.jpeg" alt="" />
+          <h4>Bachelor Of <br />Social Service</h4>
+        </div>
+        <div class="nav-links">
+          <p class="nav-link"><a href="">Home</a></p>
+          <p class="nav-link"><a href="">About Us</a></p>
+          <p class="nav-link"><a href="">Events</a></p>
+          <p class="nav-link"><a href="">Contact</a></p>
+        </div>
+        <div class="toggle" onclick="showNavbar()">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </nav>
+
+      <nav class="side-navbar">
+        <p class="close-btn" onclick="closeNavbar()">
+          <i class="fa-solid fa-xmark"></i>
+        </p>
+        <div class="side-logo">
+          <img src="../assets/boss logo.jpeg" />
+          <h3>BOSS</h3>
+          <p>Together We Serve</p>
+        </div>
+        <div class="side-nav-links">
+          <p class="side-nav-link"><a href="">home</a></p>
+          <hr />
+          <p class="side-nav-link"><a href="">About Us</a></p>
+          <hr />
+          <p class="side-nav-link"><a href="">Events</a></p>
+          <hr />
+          <p class="side-nav-link"><a href="">Contact</a></p>
+          <hr />
+        </div>
+        <button class="btn">Become Volenteer</button>
+      </nav>
+    </header>
+
+    <header class="hero">
+      <div class="header-txt">
+        <h1>
+          Small acts of service, <span class="lasting">lasting</span> human
+          dignity.
+        </h1>
+        <p>
+          BOSS is a community of student volunteers and social workers in Salem,
+          Tamil Nadu — feeding the hungry, caring for the elderly, and showing
+          up for people who are often overlooked.
+        </p>
+        <div class="hero-btn-container">
+          <button class="btn hero-btn">Become Volenteer</button>
+          <button class="btn btn-secondary">Explore Works</button>
+        </div>
+      </div>
+
+      <div class="header-img">
+        <img src="../assets/boss header sample1.jpg" alt="" />
+      </div>
+    </header>
+
+    <!-- CTA -->
+    <section class="about-cta">
+      <div>
+        <span class="section-label">BE PART OF THE MOVEMENT</span>
+
+        <h2>Small acts can create lasting change.</h2>
+
+        <p>
+          Join BOSS and help us continue showing up for the people who need it
+          most.
+        </p>
+      </div>
+    </section>
+
+    <main class="about-page">
+      <!-- ABOUT INTRO -->
+      <section class="about-intro">
+        <div class="about-image">
+          <img
+            src="../assets/boss who we are img.jpeg"
+            alt="BOSS volunteers serving the community"
+          />
+        </div>
+
+        <div class="about-content">
+          <span class="section-label">WHO WE ARE</span>
+
+          <h1>
+            A student-led movement built on
+            <span>showing up, consistently.</span>
+          </h1>
+
+          <p>
+            BOSS began with a handful of social service students in Salem who
+            chose to spend their weekends with people the city moves past —
+            daily-wage families, elderly residents living alone, and children
+            without access to basic care.
+          </p>
+
+          <p>
+            What started as one food drive is now a standing community of
+            volunteers across colleges.
+          </p>
+
+          <p>
+            We don't run one-off campaigns. We return to the same streets, the
+            same shelters, and the same families — because trust is built in the
+            second visit, not the first.
+          </p>
+        </div>
+      </section>
+
+      <!-- MISSION / VISION -->
+      <section class="mission-vision">
+        <div class="section-heading">
+          <span class="section-label">WHAT DRIVES US</span>
+
+          <h2>Service with purpose.</h2>
+
+          <p>
+            Everything we do is guided by consistency, dignity and
+            responsibility towards the communities we serve.
+          </p>
+        </div>
+
+        <div class="mission-grid">
+          <article class="mission-card">
+            <div class="card-icon">
+              <i class="fa-solid fa-hand-holding-heart"></i>
+            </div>
+
+            <h3>Our Mission</h3>
+
+            <p>
+              Deliver consistent, dignified support to underserved communities
+              across Salem.
+            </p>
+          </article>
+
+          <article class="mission-card">
+            <div class="card-icon">
+              <i class="fa-solid fa-eye"></i>
+            </div>
+
+            <h3>Our Vision</h3>
+
+            <p>
+              A Salem where no elderly person eats alone and no family is
+              invisible.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- WHAT WE DO -->
+      <section class="what-we-do">
+        <div class="section-heading">
+          <span class="section-label">WHAT WE DO</span>
+
+          <h2>Showing up where it matters.</h2>
+
+          <p>
+            Our volunteers work directly with communities to provide practical
+            support where it is needed most.
+          </p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <i class="fa-solid fa-utensils"></i>
+            <h3>Food Support</h3>
+            <p>Supporting people and families facing food insecurity.</p>
+          </article>
+
+          <article class="service-card">
+            <i class="fa-solid fa-person-cane"></i>
+            <h3>Elderly Care</h3>
+            <p>
+              Spending time with and supporting elderly people in our
+              communities.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <i class="fa-solid fa-children"></i>
+            <h3>Community Support</h3>
+            <p>
+              Working with communities and individuals who are often overlooked.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <div class="policy-title">
+      <h1>Fund & Donation Policy</h1>
+      <p>Every contribution. Every rupee. Every smile.</p>
+    </div>
+
+    <section class="policy-card-container">
+      <div class="policy-cards">
+        <h2>1.Purpose</h2>
+        <p>Funds Are Used Only For Approved Initiatives</p>
+      </div>
+
+      <div class="policy-cards">
+        <h2>2.Transparancy</h2>
+        <p>Every Contricubion Is Properly Recorded</p>
+      </div>
+
+      <div class="policy-cards">
+        <h2>3.No personal Use</h2>
+        <p>Funds Are Never For Personal Use</p>
+      </div>
+
+      <div class="policy-cards">
+        <h2>4.Recepts & Records</h2>
+        <p>Contributions Are Properly Recorded</p>
+      </div>
+
+      <div class="policy-cards">
+        <h2>5.Donor Information</h2>
+        <p>Donor Information Handles Responsibly</p>
+      </div>
+
+      <div class="policy-cards">
+        <h2>6.Accountability</h2>
+        <p>Leadership Ensures Responsible Use</p>
+      </div>
+
+      <div class="policy-cards">
+        <h2>7.Authorized Collection</h2>
+        <p>Authorized BOSS Representatives Collect Funds</p>
+      </div>
+
+      <div class="policy-cards">
+        <h2>8.Misuse Of Funds</h2>
+        <p>Any Suspected Fraud of Funds Will Be Taken Seriously</p>
+      </div>
+    </section>
+
+    <!--Recent Activities-->
+
+    <div class="recent-container">
+      <div class="activity-heading">
+        <span>RECENT ACTIVITIES</span>
+        <h1>Our latest events on the ground</h1>
+
+        <p>A look at what showing up actually looks like, month after month.</p>
+      </div>
+      <div class="recent-activity">
+        <article class="recent-cards">
+          <img src="../assets/dasanayakampati govt school.jpeg" alt="" />
+          <div class="rc1">
+            <h2>Government School</h2>
+            <p>AI Foundation And Linkdin Awareness Program</p>
+          </div>
+          <div class="rc">
+            <i class="fa-solid fa-location-dot"></i>
+            <p>Government Higher Secondary School Dasanaikenpatti</p>
+          </div>
+        </article>
+        <article class="recent-cards">
+          <img src="../assets/helox open school.jpeg" alt="" />
+          <div class="rc1">
+            <h2>Helikx Open School</h2>
+            <p>AI Foundation And Linkdin Awareness Program</p>
+          </div>
+          <div class="rc">
+            <i class="fa-solid fa-location-dot"></i>
+            <p>Helix Open School Salem</p>
+          </div>
+        </article>
+        <article class="recent-cards">
+          <img src="../assets/undurkol old age home.jpeg" alt="" />
+          <div class="rc1">
+            <h2>Undrukol Old Age Home</h2>
+            <p>Shares Smile</p>
+          </div>
+          <div class="rc">
+            <i class="fa-solid fa-location-dot"></i>
+            <p>Undrukol Home For The Aged Dasanaikenpatti</p>
+          </div>
+        </article>
+
+        <article class="recent-cards">
+          <img src="../assets/undurkol old age home.jpeg" alt="" />
+          <div class="rc1">
+            <h2>Undrukol Old Age Home</h2>
+            <p>Shares Smile</p>
+          </div>
+          <div class="rc">
+            <i class="fa-solid fa-location-dot"></i>
+            <p>Undrukol Home For The Aged Dasanaikenpatti</p>
+          </div>
+        </article>
+        
+      </div>
+    </div>
+
+    <!--Image Gallery-->
+    <section class="gallery-container">
+      <div class="gallery-heading">
+        <span>IN PICTURES</span>
+        <h2>Moments From The Field</h2>
+        <p>Our Memories</p>
+      </div>
+
+      <div class="gallery-img-container">
+        <div class="gallery-img item1">
+          <img src="../assets/BOSS activity 2.jpeg" alt="" />
+        </div>
+
+        <div class="gallery-img item2">
+          <img src="../assets/BOSS activity 2.jpeg" alt="" />
+        </div>
+
+        <div class="gallery-img item3">
+          <img src="../assets/BOSS activity 2.jpeg" alt="" />
+        </div>
+
+        <div class="gallery-img item4">
+          <img src="../assets/BOSS activity 2.jpeg" alt="" />
+        </div>
+
+        <div class="gallery-img item5">
+          <img src="../assets/BOSS activity 2.jpeg" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <section class="founder">
+      <div class="founder-img">
+        <img src="../assets/boss test owner img.jpeg" alt="" />
+      </div>
+
+      <div class="founder-details">
+        <span>Founder & Managing Trustee</span>
+        <h1>Aadhav Haran</h1>
+        <span>Founder of BOSS</span>
+        <p>
+          Service isn't a single event on a calendar. It's a promise to keep
+          coming back — to the same street, the same family, the same person —
+          until they no longer feel forgotten.
+        </p>
+
+        <div class="founder-socials">
+          <a
+            href="https://www.linkedin.com/in/YOUR-LINKEDIN"
+            class="social-link linkedin"
+            target="https://www.linkedin.com/in/bachelors-of-social-services-b31838425?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+            aria-label="LinkedIn"
+          >
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+
+          <a
+            href="https://wa.me/YOURNUMBER"
+            class="social-link whatsapp"
+            target="_+91 91762 92738"
+            aria-label="WhatsApp"
+          >
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+
+          <a
+            href="https://www.instagram.com/YOUR-USERNAME"
+            class="social-link instagram"
+            target="https://www.instagram.com/bossforchange/"
+            aria-label="Instagram"
+          >
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!--Members details-->
+    <section class="members">
+      <div class="member-heading">
+        <span>MEET THE TEAM</span>
+        <h1>The People Behind Every Visit</h1>
+        <p>A small core team coordinating volunteers, programs and partners.</p>
+      </div>
+
+      <div class="member-image-container">
+        <div class="member-image">
+          <img src="../assets/boss test owner img.jpeg" alt="" />
+        </div>
+        <div class="member-image">
+          <img src="../assets/boss test owner img.jpeg" alt="" />
+        </div>
+        <div class="member-image">
+          <img src="../assets/boss test owner img.jpeg" alt="" />
+        </div>
+        <div class="member-image">
+          <img src="../assets/boss test owner img.jpeg" alt="" />
+        </div>
+        <div class="member-image">
+          <img src="../assets/boss test owner img.jpeg" alt="" />
+        </div>
+        <div class="member-image">
+          <img src="../assets/boss test owner img.jpeg" alt="" />
+        </div>
+        <div class="member-image">
+          <img src="../assets/boss test owner img.jpeg" alt="" />
+        </div>
+        <div class="member-image">
+          <img src="../assets/boss test owner img.jpeg" alt="" />
+        </div>
+        <div class="member-image">
+          <img src="../assets/boss test owner img.jpeg" alt="" />
+        </div>
+        <div class="member-image">
+          <img src="../assets/boss test owner img.jpeg" alt="" />
+        </div>
+
+        
+      </div>
+    </section>
+
+    <!--Volumteer CTA-->
+    <section class="volunteer-cta">
+      <div>
+        <span class="section-label">BE PART OF THE MOVEMENT</span>
+
+        <h2>Your Sunday morning can change someone's whole month.</h2>
+
+        <p>
+          Join 70+ volunteers already showing up. No experience needed — just a
+          few hours and a willingness to care.
+        </p>
+
+        <div class="volunteer-btns">
+          <button class="btn">Become Volunteer</button>
+          <button class="btn">Join Our WhatsApp Community</button>
+          <button class="btn">Follow Us On Instagram</button>
+        </div>
+      </div>
+    </section>
+
+    <!--contact    -->
+
+    <section class="contact">
+      <div class="contact-heading member-heading">
+        <span>Get In Touch</span>
+        <h1>We'd love to hear from you</h1>
+        <p>Reach out to volunteer, partner, or bring BOSS to your community.</p>
+      </div>
+
+      <section class="contact-container">
+        <div class="contact-details-container">
+          <div class="contact-details">
+            <div class="con-det1">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+
+            <div class="con-det2">
+              <h3 class="icon">Phone</h3>
+              <p>+91 91762 92738</p>
+            </div>
+          </div>
+
+          <div class="contact-details">
+            <div class="con-det1">
+              <i class="fa-brands fa-envelope"></i>
+            </div>
+
+            <div class="con-det2">
+              <h3 class="icon">Email</h3>
+              <p>adh27@gmail.com</p>
+            </div>
+          </div>
+
+          <div class="contact-details">
+            <div class="con-det1">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+
+            <div class="con-det2">
+              <h3 class="icon">WhatsApp</h3>
+              <p>+91 91762 92738</p>
+            </div>
+          </div>
+
+          <div class="contact-details">
+            <div class="con-det1">
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+
+            <div class="con-det2">
+              <h3 class="icon">Instagram</h3>
+              <p>+91 91762 92738</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="google-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3935.990297221535!2d77.57983007479888!3d9.422253090655648!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b06c3524332e7e7%3A0x4b2cfaaae6e25976!2sPoorna&#39;s%20Kitchen!5e0!3m2!1sen!2sin!4v1783326520379!5m2!1sen!2sin"
+            width="600"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+          ></iframe>
+        </div>
+      </section>
+    </section>
+
+    <!--------footer-------->
+    <section class="footer">
+
+      <div class="footer1">
+
+        <div class="footer-logo ">
+          <img src="../assets/boss logo.jpeg" alt="" />
+          <h4>Bachelor Of <br />Social Service</h4>
+        </div>
+
+        <div class="footer1-content">
+          <p>
+            Bachelors of Social Service — <br> a student-led community serving Salem,
+            Tamil Nadu since 2015.
+          </p>
+        </div>
+
+        <div class="footer1-links">
+           <a
+            href="https://www.linkedin.com/in/YOUR-LINKEDIN"
+            class="social-link linkedin"
+            target="https://www.linkedin.com/in/bachelors-of-social-services-b31838425?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+            aria-label="LinkedIn"
+          >
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+
+          <a
+            href="https://wa.me/YOURNUMBER"
+            class="social-link whatsapp"
+            target="_+91 91762 92738"
+            aria-label="WhatsApp"
+          >
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+
+          <a
+            href="https://www.instagram.com/YOUR-USERNAME"
+            class="social-link instagram"
+            target="https://www.instagram.com/bossforchange/"
+            aria-label="Instagram"
+          >
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+        </div>
+      </div>
+
+      <div class="footer2">
+        <h4>Quick Links</h4>
+        <div class="quick-links">
+          <p ><a href="">Home</a></p>
+          <p ><a href="">About Us</a></p>
+          <p ><a href="">Events</a></p>
+          <p ><a href="">Contact</a></p>
+        </div>
+      </div>
+
+      <div class="footer3">
+        <h4>Get Involved</h4>
+        <div class="quick-links">
+          <p ><a href="">Volunteer</a></p>
+          <p ><a href="">Donate</a></p>
+          <p ><a href="">Join Member</a></p>
+          <p ><a href="">Gallery</a></p>
+        </div>
+        
+      </div>
+
+      <div class="footer4">
+        <h4>Contact</h4>
+        <div class="quick-links">
+          <p ><a href="">Salem,TamilNadu</a></p>
+          <p ><a href="">bachelorsofsocialservice@gmail.com</a></p>
+          <p ><a href="">_+91 91762 92738</a></p>          
+        </div>
+        
+      </div>
+
+
+    </section>
+
+    <script src="../script.js"></script>
+  </body>
+</html>
+
+```
+
+# ================================================== FILE: css/variable.css
+```css
+:root {
+
+  /* =========================
+     COLORS
+  ========================= */
+
+  --color-primary: #0B234A;
+  --color-primary-800: #123163;
+  --color-primary-700: #1A417F;
+
+  --color-secondary: #C88A1A;
+  --color-secondary-500: #DBA23A;
+  --color-secondary-100: #FBEED9;
+
+  --color-success: #2E7D32;
+  --color-warning: #B45309;
+
+  --color-bg: #FCFCFA;
+  --color-surface: #FFFFFF;
+
+  --color-heading: #1F2937;
+  --color-text: #4B5563;
+  --color-muted: #6B7280;
+  --color-border: #E5E7EB;
+
+  /* =========================
+     TYPOGRAPHY
+  ========================= */
+
+  --font-heading: "Poppins", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  /* Fluid Type Scale */
+  --fs-h1: clamp(2.1rem, 5vw, 4.2rem);
+  --fs-h2: clamp(1.7rem, 3.5vw, 2.75rem);
+  --fs-h3: clamp(1.25rem, 2.5vw, 1.5rem);
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+
+  --lh-heading: 1.15;
+  --lh-body: 1.6;
+
+  /* =========================
+     SPACING (8pt system)
+  ========================= */
+
+  --space-1: 0.5rem;   /* 8px */
+  --space-2: 1rem;     /* 16px */
+  --space-3: 1.5rem;   /* 24px */
+  --space-4: 2rem;     /* 32px */
+  --space-5: 3rem;     /* 48px */
+  --space-6: 4rem;     /* 64px */
+  --space-7: 6rem;     /* 96px */
+  --space-8: 8rem;     /* 128px */
+
+  /* =========================
+     RADIUS
+  ========================= */
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* =========================
+     SHADOWS
+  ========================= */
+
+  --shadow-sm: 0 4px 15px rgba(11, 35, 74, 0.08);
+  --shadow-md: 0 10px 30px rgba(11, 35, 74, 0.12);
+  --shadow-lg: 0 20px 45px rgba(11, 35, 74, 0.16);
+  --shadow-gold: 0 0 0 4px rgba(200, 138, 26, 0.15);
+
+  /* =========================
+     LAYOUT
+  ========================= */
+
+  --container-max: 1240px;
+  --container-padding: 24px;
+
+  /* =========================
+     TRANSITIONS
+  ========================= */
+
+  --transition-fast: 180ms ease;
+  --transition-base: 300ms ease;
+  --transition-slow: 450ms ease;
+
+   
+    --animation : animation:pulse 2s infinite (@keyframes pulse{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.06);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+});
+    
+}
+```
+
+# ================================================== FILE: css/style.css
+```css
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap");
+@import url("variable.css");
+@import url("responsive.css");
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+body {
+  font-family: var(--font-body);
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+}
+/*- navnar- */
+
+.nav-links {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  padding: 10px;
+  margin-left: auto;
+  column-gap: 40px;
+}
+.nav-logo {
+  display: flex;
+  column-gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+.nav-logo h4 {
+  color: var(--color-primary-800);
+}
+.nav-logo img {
+  border-radius: 30px;
+  height: 50px;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem clamp(1rem, 4vw, 3rem);
+  box-shadow:
+    rgba(14, 63, 126, 0.04) 0px 0px 0px 1px,
+    rgba(42, 51, 69, 0.04) 0px 1px 1px -0.5px,
+    rgba(42, 51, 70, 0.04) 0px 3px 3px -1.5px,
+    rgba(42, 51, 70, 0.04) 0px 6px 6px -3px,
+    rgba(14, 63, 126, 0.04) 0px 12px 12px -6px,
+    rgba(14, 63, 126, 0.04) 0px 24px 24px -12px;
+}
+.nav-link:hover {
+  transform: scale(1.1);
+}
+.nav-links a {
+  text-decoration: none;
+  color: var(--color-primary-800);
+  font-size: large;
+}
+.nav-link a:hover {
+  color: var(--color-secondary);
+}
+.nav-links a {
+  position: relative;
+  text-decoration: none;
+  color: var(--color-primary-800);
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background: var(--color-secondary);
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+.toggle {
+  display: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--color-primary-800);
+}
+
+/* side-navbar */
+.side-navbar {
+  position: fixed;
+  height: 100%;
+  width: 280px;
+  top: 0;
+  bottom: 0;
+  background-color: var(--color-primary-800);
+  z-index: 2;
+  color: white;
+  padding: 20px;
+  left: -100%;
+  transition: left 0.45s ease;
+  display: none;
+}
+.side-logo {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.side-logo img {
+  width: 80px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.side-logo h3 {
+  color: white;
+}
+
+.side-logo p {
+  color: #d7d7d7;
+  font-size: 0.9rem;
+}
+
+.xmark {
+  text-align: right;
+  cursor: pointer;
+}
+
+.close-btn {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.close-btn i {
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.close-btn i:hover {
+  color: var(--color-secondary);
+  transform: rotate(90deg);
+}
+.side-nav-link {
+  margin-bottom: 50px;
+  margin: 30px;
+}
+.side-nav-link a {
+  text-decoration: none;
+  color: white;
+  font-size: large;
+}
+.side-nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 20px;
+  flex: 1;
+}
+.side-nav-link a:hover {
+  color: var(--color-secondary);
+}
+.side-nav-link:hover {
+  transform: translateY(-2px);
+}
+.btn {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  margin-top: 20px;
+  border-radius: 16px;
+  background: linear-gradient(
+    135deg,
+    var(--color-secondary),
+    var(--color-secondary-500)
+  );
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 12px 25px rgba(200, 138, 26, 0.25);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 35px rgba(200, 138, 26, 0.35);
+}
+
+/*----hero-section----*/
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(2rem, 5vw, 5rem);
+
+  max-width: var(--container-max);
+  margin: auto;
+
+  padding: 4rem var(--container-padding);
+}
+
+.header-txt {
+  flex: 1;
+  max-width: 42rem; /* ~672px */
+}
+.header-img {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.header-img img {
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+}
+.header-txt h1 {
+  font-size: var(--fs-h1);
+  margin-bottom: var(--space-3);
+  letter-spacing: -0.02em;
+  color: var(--color-primary);
+  margin-bottom: 30px;
+}
+.lasting {
+  color: var(--color-secondary);
+}
+.header-txt p {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  color: var(--color-text);
+  margin-bottom: 30px;
+}
+.header-img img {
+  height: 600px;
+  border-radius: 24px;
+  box-shadow: var(--shadow-lg);
+
+  animation: float 4s ease-in-out infinite;
+}
+.hero-btn-container {
+  display: flex;
+  gap: 30px;
+}
+
+.hero-btn {
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.hero-btn:hover {
+  transform: translateY(-5px) scale(1.03);
+}
+.btn-secondary {
+  color: var(--color-primary);
+  background-color: var(--color-secondary-500);
+  border: solid var(--color-primary-800);
+  background: none;
+}
+.btn-secondary:hover {
+  color: white;
+  background-color: var(--color-primary-800);
+}
+
+/*---policy--*/
+
+.policy-title {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  margin-bottom: 64px;
+}
+.policy-title h1 {
+  font-size: clamp(1.5rem, 3.5vw, 2.75rem);
+  color: var(--color-primary);
+}
+.policy-title p {
+  font-size: var(--fs-small);
+  color: var(--color-text);
+}
+.policy-card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+  padding: 24px;
+  gap: var(--space-3);
+ 
+}
+.policy-cards {
+  box-shadow:
+    rgba(0, 0, 0, 0.25) 0px 14px 28px,
+    rgba(0, 0, 0, 0.22) 0px 10px 10px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 24px;
+
+  transition:
+    transform var(--transition-base),
+    box-shadow var(--transition-base);
+}
+.policy-cards:hover {
+  transform: translateY(-3px);
+  transition: 0.3s;
+  cursor: pointer;
+  background-color: var(--color-primary-800);
+  color: var(--color-bg);
+}
+.policy-cards:hover h2,
+.policy-cards:hover p {
+  color: white;
+}
+
+.policy-cards h2 {
+  color: var(--color-primary-800);
+}
+.policy-cards p {
+  color: var(--color-text);
+}
+.policy-btn {
+  width: 50%;
+  margin-left: 25%;
+  background-color: var(--color-primary-800);
+  transform: translateY(-5px) scale(1.03);
+}
+
+.policy-cards {
+  opacity: 0;
+  transform: translateY(40px);
+
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+
+.policy-cards.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ========================================
+   ABOUT PAGE
+======================================== */
+
+.about-page {
+  overflow: hidden;
+}
+
+/* ========================================
+   ABOUT INTRO
+======================================== */
+
+.about-intro {
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) minmax(300px, 1fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 6rem);
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding: clamp(3rem, 7vw, 7rem) var(--container-padding);
+}
+
+.about-image {
+  display: flex;
+  justify-content: center;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 520px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  animation: float 4s ease-in-out infinite;
+}
+
+.about-content {
+  max-width: 600px;
+}
+
+.section-label {
+  display: inline-block;
+
+  margin-bottom: var(--space-2);
+
+  color: var(--color-secondary);
+
+  font-size: var(--fs-small);
+
+  font-weight: 700;
+
+  letter-spacing: 0.12em;
+}
+
+.about-content h1 {
+  color: var(--color-primary);
+
+  font-size: clamp(2rem, 4vw, 3.5rem);
+
+  line-height: 1.15;
+
+  margin-bottom: var(--space-3);
+}
+
+.about-content h1 span {
+  color: var(--color-secondary);
+}
+
+.about-content p {
+  color: var(--color-text);
+
+  font-size: 1.05rem;
+
+  line-height: var(--lh-body);
+
+  margin-bottom: var(--space-2);
+}
+
+/* ========================================
+   MISSION / VISION
+======================================== */
+
+.mission-vision {
+  background: var(--color-bg);
+
+  padding: clamp(4rem, 8vw, 7rem) var(--container-padding);
+}
+
+.section-heading {
+  max-width: 700px;
+
+  margin-inline: auto;
+
+  text-align: center;
+
+  margin-bottom: var(--space-6);
+}
+
+.section-heading h2 {
+  color: var(--color-primary);
+
+  font-size: var(--fs-h2);
+
+  margin-bottom: var(--space-2);
+}
+
+.section-heading p {
+  color: var(--color-text);
+
+  line-height: var(--lh-body);
+}
+
+.mission-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, minmax(250px, 1fr));
+
+  gap: var(--space-3);
+
+  max-width: 900px;
+
+  margin-inline: auto;
+}
+
+.mission-card {
+  background: var(--color-surface);
+
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+
+  border-radius: var(--radius-md);
+
+  box-shadow: var(--shadow-sm);
+
+  transition:
+    transform var(--transition-base),
+    box-shadow var(--transition-base);
+}
+
+.mission-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow: var(--shadow-md);
+}
+
+.card-icon {
+  width: 50px;
+  height: 50px;
+
+  display: grid;
+  place-items: center;
+
+  margin-bottom: var(--space-2);
+
+  border-radius: var(--radius-sm);
+
+  background: var(--color-secondary-100);
+
+  color: var(--color-secondary);
+
+  font-size: 1.3rem;
+}
+
+.mission-card h3 {
+  color: var(--color-primary);
+
+  font-size: var(--fs-h3);
+
+  margin-bottom: var(--space-1);
+}
+
+.mission-card p {
+  color: var(--color-text);
+
+  line-height: var(--lh-body);
+}
+
+/* ========================================
+   WHAT WE DO
+======================================== */
+
+.what-we-do {
+  max-width: var(--container-max);
+
+  margin-inline: auto;
+
+  padding: clamp(4rem, 8vw, 7rem) var(--container-padding);
+}
+
+.service-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, minmax(200px, 1fr));
+
+  gap: var(--space-3);
+}
+
+.service-card {
+  padding: var(--space-4);
+
+  border: 1px solid var(--color-border);
+
+  border-radius: var(--radius-md);
+
+  transition:
+    transform var(--transition-base),
+    background-color var(--transition-base);
+}
+
+.service-card i {
+  color: var(--color-secondary);
+
+  font-size: 1.8rem;
+
+  margin-bottom: var(--space-2);
+}
+
+.service-card h3 {
+  color: var(--color-primary);
+
+  margin-bottom: var(--space-1);
+}
+
+.service-card p {
+  color: var(--color-text);
+
+  line-height: var(--lh-body);
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+
+  background: var(--color-primary);
+}
+
+.service-card:hover h3,
+.service-card:hover p,
+.service-card:hover i {
+  color: white;
+}
+
+/* ========================================
+   CTA
+======================================== */
+
+.about-cta {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: var(--space-4);
+
+  max-width: var(--container-max);
+
+  margin: 0 auto clamp(3rem, 8vw, 7rem);
+
+  padding: clamp(2rem, 5vw, 4rem);
+
+  background: var(--color-primary);
+
+  border-radius: var(--radius-lg);
+}
+
+.about-cta h2 {
+  color: white;
+
+  font-size: var(--fs-h2);
+
+  margin-bottom: var(--space-1);
+}
+
+.about-cta p {
+  color: rgba(255, 255, 255, 0.8);
+
+  max-width: 600px;
+
+  line-height: var(--lh-body);
+}
+
+.about-cta .btn {
+  width: auto;
+
+  flex-shrink: 0;
+
+  padding-inline: 2rem;
+}
+
+/* ========================================
+   RECENT ACTIVITIES
+======================================== */
+
+.activity-heading {
+    max-width: 700px;
+    margin-inline: auto;
+    padding: clamp(4rem, 8vw, 7rem) var(--container-padding);
+    text-align: center;
+}
+
+.activity-heading span {
+    display: inline-block;
+    margin-bottom: var(--space-2);
+    color: var(--color-secondary);
+    font-size: var(--fs-small);
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.activity-heading h1 {
+    color: var(--color-primary);
+    font-size: var(--fs-h2);
+    margin-bottom: var(--space-2);
+}
+
+.activity-heading p {
+    color: var(--color-text);
+    line-height: var(--lh-body);
+}
+
+
+/* ========================================
+   CARD GRID
+======================================== */
+
+.recent-activity {
+    display: grid;
+
+    /* Automatically creates new rows */
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(280px, 1fr)
+    );
+
+    gap: clamp(1.5rem, 3vw, 2.5rem);
+
+    width: min(1200px, 100%);
+    margin-inline: auto;
+
+    padding: 0 var(--container-padding) 
+             clamp(4rem, 8vw, 7rem);
+}
+
+
+/* ========================================
+   CARD
+======================================== */
+
+.recent-cards {
+    min-width: 0;
+
+    border-radius: var(--radius-lg);
+
+    overflow: hidden;
+
+    background: var(--color-bg);
+
+    box-shadow:
+        rgba(0, 0, 0, 0.12) 0px 5px 15px;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* ========================================
+   CARD HOVER
+======================================== */
+
+.recent-cards:hover {
+    transform: translateY(-6px);
+
+    box-shadow:
+        rgba(0, 0, 0, 0.18) 0px 12px 25px;
+}
+
+
+/* ========================================
+   IMAGE
+======================================== */
+
+.recent-cards img {
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 5 / 4;
+
+    object-fit: cover;
+
+    transition:
+        transform 0.5s ease;
+}
+
+
+/* Image alone moves */
+
+.recent-cards:hover img {
+    transform: scale(1.08);
+}
+
+
+/* ========================================
+   CARD CONTENT
+======================================== */
+
+.rc1 {
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+
+    padding: 24px;
+}
+
+.recent-cards h2 {
+    color: var(--color-primary);
+
+    margin: 0;
+
+    font-size: 1.25rem;
+}
+
+.recent-cards p {
+    color: var(--color-text);
+
+    margin: 0;
+
+    line-height: 1.5;
+}
+
+
+/* ========================================
+   LOCATION
+======================================== */
+
+.rc {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 10px;
+
+    padding:
+        0 24px 24px;
+
+    font-size: var(--fs-small);
+}
+
+.rc i {
+    color: var(--color-secondary);
+
+    margin-top: 3px;
+
+    flex-shrink: 0;
+}
+
+/* ------- GALLERY -------*/
+
+.gallery-container {
+  background: var(--color-bg);
+}
+
+.gallery-heading {
+  max-width: 700px;
+  max-width: var(--container-max);
+
+  margin-inline: auto;
+
+  padding: clamp(4rem, 8vw, 7rem) var(--container-padding);
+
+  text-align: center;
+}
+
+.gallery-heading h2 {
+  color: var(--color-primary);
+
+  font-size: var(--fs-h2);
+
+  margin-bottom: var(--space-2);
+}
+
+.gallery-heading p {
+  color: var(--color-text);
+
+  line-height: var(--lh-body);
+}
+
+.gallery-heading span {
+  display: inline-block;
+
+  margin-bottom: var(--space-2);
+
+  color: var(--color-secondary);
+
+  font-size: var(--fs-small);
+
+  font-weight: 700;
+
+  letter-spacing: 0.12em;
+}
+
+.gallery-img-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 220px;
+  gap: 16px;
+  max-width: 1200px;
+  margin: auto;
+  padding: 24px;
+}
+.gallery-img {
+  overflow: hidden;
+  border-radius: 20px;
+}
+.gallery-img {
+  overflow: hidden;
+  border-radius: 20px;
+  transition: transform 0.3s ease;
+}
+
+.gallery-img:hover {
+  transform: translateY(-5px);
+}
+.gallery-img:hover img {
+  transform: scale(1.08);
+}
+.gallery-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.item1 {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.item2 {
+  grid-column: span 1;
+  grid-row: span 1;
+}
+
+.item3 {
+  grid-column: span 1;
+  grid-row: span 1;
+}
+
+.item4 {
+  grid-column: span 2;
+  grid-row: span 1;
+}
+
+.item5 {
+  grid-column: span 2;
+  grid-row: span 1;
+}
+
+/* ------- FOUNDER -------*/
+.founder {
+  max-width: var(--container-max);
+  margin-inline: auto;
+  background-color: var(--color-primary-800);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  display: flex;
+  gap: 30px;
+  margin-top: var(--space-6);
+  margin-bottom: var(--space-6);
+}
+.founder-img {
+  display: flex;
+  justify-content: center;
+}
+
+.founder-img img {
+  width: 100%;
+  max-width: 520px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.founder-details {
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  margin-inline: auto;
+}
+
+.founder-details h1 {
+  color: white;
+
+  font-size: clamp(2.1rem, 3.5vw, 2.75rem);
+
+  margin-bottom: var(--space-2);
+}
+
+.founder-details p {
+  color: var(--color-text);
+  font-size: var(--fs-body);
+  color: white;
+
+  line-height: var(--lh-body);
+}
+.founder-details span {
+  display: inline-block;
+
+  margin-bottom: var(--space-2);
+
+  color: var(--color-secondary);
+
+  font-size: var(--fs-h3);
+
+  font-weight: 700;
+
+  letter-spacing: 0.12em;
+}
+
+.founder-socials {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.social-link {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #e5e5e5;
+  border-radius: 50%;
+
+  color: var(--color-primary-800);
+  background: white;
+
+  text-decoration: none;
+
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease,
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.social-link:hover {
+  transform: translateY(-4px);
+
+  background-color: var(--color-secondary);
+  border-color: var(--color-primary-800);
+
+  box-shadow: 0 8px 18px rgba(18, 49, 99, 0.18);
+}
+
+/*----------member cards------*/
+.members {
+  background: var(--color-bg);
+  margin-bottom: var(--space-6);
+ 
+}
+
+.member-heading {
+  max-width: 700px;
+  max-width: var(--container-max);
+
+  margin-inline: auto;
+
+  padding: clamp(4rem, 8vw, 7rem) var(--container-padding);
+
+  text-align: center;
+}
+
+.member-heading h1 {
+  color: var(--color-primary);
+
+  font-size: var(--fs-h2);
+
+  margin-bottom: var(--space-2);
+}
+
+.member-heading p {
+  color: var(--color-text);
+
+  line-height: var(--lh-body);
+}
+
+.member-heading span {
+  display: inline-block;
+
+  margin-bottom: var(--space-2);
+
+  color: var(--color-secondary);
+
+  font-size: var(--fs-small);
+
+  font-weight: 700;
+
+  letter-spacing: 0.12em;
+}
+
+.member-image-container {
+  
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: clamp(2rem, 6vw, 6rem);
+  margin-inline: auto;
+  padding: 24px;
+  max-width: var(--container-max);
+}
+.member-image {
+  display: flex;
+  justify-content: center;
+}
+
+.member-image img {
+  width: 100%;
+  max-width: 520px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  
+}
+
+.member-image img:hover {
+  box-shadow: var(--shadow-lg);
+  text-decoration: none;
+
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease,
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+
+  transform: translateY(-5px);
+}
+
+/*---------BECOME VOLUNTEER------*/
+
+
+.volunteer-cta {
+  display: flex;
+
+  justify-content: space-between;
+
+  gap: var(--space-4);
+
+  max-width: var(--container-max);
+
+  margin: 0 auto clamp(3rem, 8vw, 7rem);
+
+  padding: clamp(2rem, 5vw, 4rem);
+
+  background: var(--color-primary);
+
+  border-radius: var(--radius-lg);
+  
+  margin-bottom: 0;
+  
+}
+
+.volunteer-cta h2 {
+  color: white;
+
+  font-size: var(--fs-h2);
+
+  margin-bottom: var(--space-1);
+}
+
+.volunteer-cta p {
+  color: rgba(255, 255, 255, 0.8);
+  
+  max-width: 600px;
+
+  line-height: var(--lh-body);
+}
+
+.volunteer-cta .btn {
+  width: auto;
+
+  flex-shrink: 0;
+
+  padding-inline: 2rem;
+
+}
+
+.volunteer-btns{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-top: 30px;
+  
+}
+
+/*--------contact-------*/
+
+.contact{
+  justify-content: space-between;
+
+  gap: var(--space-4);
+
+  max-width: var(--container-max);
+
+  margin: 0 auto clamp(3rem, 8vw, 7rem);
+
+  padding: clamp(2rem, 5vw, 4rem);
+
+  margin-bottom: 0;
+  
+
+}
+.contact-container{
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(2,1fr);
+  
+  
+
+}
+
+.contact-details-container{
+  display: grid;
+  gap: 20px;
+
+}
+.contact-details{
+  display: flex;
+  gap: 20px;
+ padding: 24px;
+ box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
+ border-radius: var(--radius-sm);
+}
+
+.con-det1 i{
+  
+  padding: 15px;
+  border-radius: var(--radius-sm);
+  color: white;
+  background-color: var(--color-primary-800);
+}
+
+.con-det2 p{
+  color: var(--color-text);
+}
+
+.google-map {
+  min-width: 0;
+}
+
+.google-map iframe {
+  width: 100%;
+  max-width: 600px;
+  border-radius: var(--radius-sm);
+}
+
+/*---footer----*/
+.footer{
+  display: flex;
+  padding: 50px;
+  justify-content: space-around;
+  background-color: var(--color-primary-800);
+}
+.footer1{
+ 
+  display: flex;
+  flex-direction: column;
+  
+  gap: 20px;
+}
+.footer-logo {
+ 
+  column-gap: 10px;
+  display: flex;
+ 
+}
+.footer-logo h4 {
+  color: white;
+}
+.footer-logo img {
+  border-radius: 30px;
+  height: 50px;
+}
+.footer1-links{
+  display: flex;
+  gap: 20px;
+}
+
+.footer2 h4,.footer p{
+   color: white
+}
+.footer3 h4,.footer p{
+  color: white
+}
+.footer4 h4,.footer p{
+  color: white
+}
+.quick-links{
+  display: flex;
+  flex-direction: column;
+  
+  gap: 10px;
+   padding: 24px;
+}
+
+.quick-links a{
+  text-decoration: none;
+  color: var(--color-bg);
+  font-size: large;
+ 
+}
+
+.quick-links a:hover{
+  color: var(--color-secondary);
+}
+
+
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-18px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+```
+
+# ================================================== FILE: css/responsive.css
+```css
+@media (max-width:768px){
+
+    .toggle{
+        display: block;
+    }
+
+    .nav-links{
+        display: none;
+    }
+    .side-navbar{
+        display: block;
+    }
+
+    .hero{
+        
+        flex-direction: column-reverse;
+    }
+    .header-img img{
+        height: fit-content;
+    }
+     
+    .hero-btn-container{
+        justify-content:center;
+        flex-direction: column;
+    }
+    .btn-secondary{
+        margin-top: 0px;
+    }
+    
+    /* ========================================
+   ABOUT PAGE RESPONSIVE
+======================================== */
+
+
+
+    .about-intro {
+        grid-template-columns: 1fr;
+
+        text-align: center;
+    }
+
+    .about-content {
+        max-width: none;
+    }
+
+
+    .mission-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .about-cta {
+        flex-direction: column;
+
+        text-align: center;
+
+        margin-inline: var(--container-padding);
+    }
+
+
+    .about-cta .btn {
+        width: 100%;
+    }
+
+    .volunteer-cta {
+        flex-direction: column;
+
+        text-align: center;
+
+        margin-inline: var(--container-padding);
+    }
+
+
+    .volunteer-btns {
+       flex-direction: column;
+       gap: 10px;
+      
+    }
+    .volunteer-cta .btn {
+        width: 100%;
+    }
+
+
+
+/*--------gallery--------*/
+
+
+
+    .gallery-img-container {
+        grid-template-columns: 1fr 1fr;
+        grid-auto-rows: 180px;
+        gap: 10px;
+        padding: 16px;
+    }
+
+    .item1 {
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+
+    .item2,
+    .item3 {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+
+    .item4,
+    .item5 {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+
+   
+    .founder{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .founder-details{
+       padding: 24px;
+    }
+
+
+    /*--member---*/
+
+    .member-image-container{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    /*-----contact------*/
+
+   
+
+    .contact {
+        padding: 2rem 1rem;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .contact-details-container {
+        gap: 10px;
+    }
+
+    .contact-details {
+        padding: 12px;
+        gap: 12px;
+        align-items: center;
+    }
+
+    .con-det1 i {
+        padding: 10px;
+    }
+
+    .con-det2 h3 {
+        margin-bottom: 3px;
+    }
+
+    .con-det2 p {
+        font-size: 0.85rem;
+    }
+
+    .google-map iframe {
+        width: 100%;
+        height: 250px;
+    }
+
+    
+   
+
+
+
+}
+@media (max-width: 920px) {
+    .policy-card-container{
+        grid-template-columns: repeat(1,1fr);
+    }
+    
+    
+} 
+/* ================================
+   FOOTER RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+
+    .footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+        padding: 40px 24px;
+    }
+
+    .footer1 {
+        grid-column: 1 / -1;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer1-content {
+        max-width: 350px;
+    }
+
+    .footer2,
+    .footer3,
+    .footer4 {
+        text-align: center;
+    }
+
+    .quick-links {
+        padding: 12px 0;
+        gap: 8px;
+    }
+
+    .quick-links a {
+        font-size: 0.95rem;
+    }
+
+}
+@media (max-width: 480px) {
+
+    .footer {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 35px 20px;
+    }
+
+    .footer1 {
+        grid-column: auto;
+    }
+
+    .footer2,
+    .footer3,
+    .footer4 {
+        text-align: center;
+    }
+
+    .footer1-content p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+
+    .footer1-links {
+        justify-content: center;
+    }
+
+}
+
+
+
+```
+
+# ================================================== FILE: script.js
+```javascript
+function showNavbar(){
+    document.querySelector(".side-navbar").style.left="0";
+}
+
+function closeNavbar(){
+    document.querySelector(".side-navbar").style.left="-100%";
+}
+
+
+const cards = document.querySelectorAll(".policy-cards");
+
+const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach((entry, index) => {
+
+        if (entry.isIntersecting) {
+
+            setTimeout(() => {
+                entry.target.classList.add("show");
+            }, index * 120);
+
+            observer.unobserve(entry.target);
+        }
+
+    });
+
+}, {
+    threshold: 0.2
+});
+
+cards.forEach((card) => {
+    observer.observe(card);
+});
+```
+
+

@@ -1,0 +1,252 @@
+@media (max-width:768px){
+
+    .toggle{
+        display: block;
+    }
+
+    .nav-links{
+        display: none;
+    }
+    .side-navbar{
+        display: block;
+    }
+
+    .hero{
+        
+        flex-direction: column-reverse;
+    }
+    .header-img img{
+        height: fit-content;
+    }
+     
+    .hero-btn-container{
+        justify-content:center;
+        flex-direction: column;
+    }
+    .btn-secondary{
+        margin-top: 0px;
+       
+    }
+    
+    
+    /* ========================================
+   ABOUT PAGE RESPONSIVE
+======================================== */
+
+
+
+    .about-intro {
+        grid-template-columns: 1fr;
+
+        text-align: center;
+    }
+
+    .about-content {
+        max-width: none;
+    }
+
+
+    .mission-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .about-cta {
+        flex-direction: column;
+
+        text-align: center;
+
+        margin-inline: var(--container-padding);
+    }
+
+
+    .about-cta .btn {
+        width: 100%;
+    }
+
+    .volunteer-cta {
+        flex-direction: column;
+
+        text-align: center;
+
+        margin-inline: var(--container-padding);
+    }
+
+
+    .volunteer-btns {
+       flex-direction: column;
+       gap: 10px;
+      
+    }
+    .volunteer-cta .btn {
+        width: 100%;
+    }
+
+
+
+/*--------gallery--------*/
+
+
+
+    .gallery-img-container {
+    grid-template-columns: 1fr 1fr;
+    grid-auto-rows: 180px;
+    gap: 10px;
+    padding: 16px;
+}
+
+.item1, .item7 {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.item2, .item3, .item4, .item5, .item6,
+.item8, .item9, .item10, .item11, .item12 {
+    grid-column: span 1;
+    grid-row: span 1;
+}
+
+   
+    .founder{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .founder-details{
+       padding: 24px;
+    }
+
+
+    /*--member---*/
+
+    .member-image-container{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    /*-----contact------*/
+
+   
+
+    .contact {
+        padding: 2rem 1rem;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .contact-details-container {
+        gap: 10px;
+    }
+
+    .contact-details {
+        padding: 12px;
+        gap: 12px;
+        align-items: center;
+    }
+
+    .con-det1 i {
+        padding: 10px;
+    }
+
+    .con-det2 h3 {
+        margin-bottom: 3px;
+    }
+
+    .con-det2 p {
+        font-size: 0.85rem;
+    }
+
+    .google-map iframe {
+        width: 100%;
+        height: 250px;
+    }
+
+    
+   
+
+
+
+}
+@media (max-width: 920px) {
+    .policy-card-container{
+        grid-template-columns: repeat(1,1fr);
+    }
+    
+    
+} 
+/* ================================
+   FOOTER RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+
+    .footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+        padding: 40px 24px;
+    }
+
+    .footer1 {
+        grid-column: 1 / -1;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer1-content {
+        max-width: 350px;
+    }
+
+    .footer2,
+    .footer3,
+    .footer4 {
+        text-align: center;
+    }
+
+    .quick-links {
+        padding: 12px 0;
+        gap: 8px;
+    }
+
+    .quick-links a {
+        font-size: 0.95rem;
+    }
+
+}
+@media (max-width: 480px) {
+
+    .footer {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 35px 20px;
+    }
+
+    .footer1 {
+        grid-column: auto;
+    }
+
+    .footer2,
+    .footer3,
+    .footer4 {
+        text-align: center;
+    }
+
+    .footer1-content p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+
+    .footer1-links {
+        justify-content: center;
+    }
+
+}
+
+
