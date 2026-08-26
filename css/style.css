@@ -700,6 +700,63 @@ section {
   padding-inline: 2rem;
 }
 
+
+.volunteer-cta {
+  display: flex;
+
+  justify-content: space-between;
+
+  gap: var(--space-4);
+
+  max-width: var(--container-max);
+
+  margin: 0 auto clamp(3rem, 8vw, 7rem);
+
+  padding: clamp(2rem, 5vw, 4rem);
+
+  background: var(--color-primary);
+
+  border-radius: var(--radius-lg);
+  
+  margin-bottom: 0;
+  
+}
+
+.volunteer-cta h2 {
+  color: white;
+
+  font-size: var(--fs-h2);
+
+  margin-bottom: var(--space-1);
+}
+
+.volunteer-cta p {
+  color: rgba(255, 255, 255, 0.8);
+  
+  max-width: 600px;
+
+  line-height: var(--lh-body);
+}
+
+.volunteer-cta .btn {
+  width: auto;
+
+  flex-shrink: 0;
+
+  padding-inline: 2rem;
+
+}
+
+.volunteer-btns{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-top: 30px;
+  
+}
+
+
 /* ========================================
    RECENT ACTIVITIES
 ======================================== */
